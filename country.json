@@ -1,0 +1,1283 @@
+{
+  "name": "Cuba",
+  "slug": "cuba",
+  "iso2": "CU",
+  "accent": "#002A8F",
+  "capital": "Havana",
+  "officialName": "República de Cuba",
+  "tagline": "Havana's Council of Ministers, from MINSAP consultorios to the MINED school year.",
+  "population": "About 10 million",
+  "departmentsOnline": 22,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "The Council of Ministers is listed with the Cuban initials residents see on forms.",
+    "Province, municipality and consejo popular, including Isla de la Juventud.",
+    "MINSAP, MINED and the libreta are not renamed into a shared template."
+  ],
+  "priorityServices": [
+    "mined",
+    "mes",
+    "minsap",
+    "mincin",
+    "mindus",
+    "minal"
+  ],
+  "nationalFocus": "Keep the consultorio with MINSAP and the school file with MINED, and name the libreta where domestic trade still issues it.",
+  "geo": {
+    "levels": [
+      "Provincia",
+      "Municipio",
+      "Consejo popular"
+    ],
+    "regions": [
+      {
+        "name": "La Habana",
+        "districts": [
+          {
+            "name": "Plaza de la Revolución",
+            "areas": [
+              "Vedado",
+              "Nuevo Vedado"
+            ]
+          },
+          {
+            "name": "Habana Vieja",
+            "areas": [
+              "Catedral",
+              "Plaza Vieja"
+            ]
+          },
+          {
+            "name": "Centro Habana",
+            "areas": [
+              "Cayo Hueso",
+              "Los Sitios"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artemisa",
+        "districts": [
+          {
+            "name": "Artemisa",
+            "areas": [
+              "Centro",
+              "Lincoln"
+            ]
+          },
+          {
+            "name": "San Antonio de los Baños",
+            "areas": [
+              "Norte",
+              "Sur"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mayabeque",
+        "districts": [
+          {
+            "name": "San José de las Lajas",
+            "areas": [
+              "Centro",
+              "Naranjal"
+            ]
+          },
+          {
+            "name": "Güines",
+            "areas": [
+              "Norte",
+              "Sur"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Matanzas",
+        "districts": [
+          {
+            "name": "Matanzas",
+            "areas": [
+              "Versalles",
+              "La Playa"
+            ]
+          },
+          {
+            "name": "Cárdenas",
+            "areas": [
+              "Centro",
+              "Varadero"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Villa Clara",
+        "districts": [
+          {
+            "name": "Santa Clara",
+            "areas": [
+              "Centro",
+              "Vigía"
+            ]
+          },
+          {
+            "name": "Remedios",
+            "areas": [
+              "Centro",
+              "Zulueta"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Camagüey",
+        "districts": [
+          {
+            "name": "Camagüey",
+            "areas": [
+              "Centro",
+              "La Vigía"
+            ]
+          },
+          {
+            "name": "Florida",
+            "areas": [
+              "Centro",
+              "Argentina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Santiago de Cuba",
+        "districts": [
+          {
+            "name": "Santiago de Cuba",
+            "areas": [
+              "Centro",
+              "Vista Alegre"
+            ]
+          },
+          {
+            "name": "Palma Soriano",
+            "areas": [
+              "Centro",
+              "La Reforma"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Holguín",
+        "districts": [
+          {
+            "name": "Holguín",
+            "areas": [
+              "Centro",
+              "Peralta"
+            ]
+          },
+          {
+            "name": "Gibara",
+            "areas": [
+              "Centro",
+              "Velasco"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Isla de la Juventud",
+        "districts": [
+          {
+            "name": "Isla de la Juventud",
+            "areas": [
+              "Nueva Gerona",
+              "La Fe",
+              "Santa Fe"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "One-party socialist republic. The president of the republic heads the state and the prime minister chairs the Council of Ministers under the Communist Party of Cuba.",
+  "executive": "President Miguel Díaz-Canel Bermúdez is head of state and Prime Minister Manuel Marrero Cruz chairs the Council of Ministers. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Cuba services for the Díaz-Canel and Marrero Council of Ministers: MINSAP consultorios, MINED schools, the libreta at domestic trade, and MFP prices, across the fifteen provinces.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Council_of_Ministers_(Cuba)",
+    "https://www.presidencia.gob.cu/"
+  ],
+  "ministries": [
+    {
+      "slug": "mined",
+      "name": "Ministerio de Educación (MINED)",
+      "description": "Ministerio de Educación (MINED) is the desk residents of República de Cuba use for Matrícula escolar, Carné de estudiante, and Certificación de estudios terminados. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Matrícula escolar",
+          "description": "Matrícula escolar is a live service of Ministerio de Educación (MINED). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carné de estudiante",
+          "description": "Carné de estudiante is a live service of Ministerio de Educación (MINED). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Certificación de estudios terminados",
+          "description": "Certificación de estudios terminados is a live service of Ministerio de Educación (MINED). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Matrícula escolar file was sent back because the name on the form does not match the civil register used by Ministerio de Educación (MINED).",
+        "The receipt for Carné de estudiante is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Certificación de estudios terminados without travelling twice."
+      ],
+      "documentTips": [
+        "For Matrícula escolar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carné de estudiante, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Matrícula escolar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Educación (MINED). Ask whether Matrícula escolar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Matrícula escolar with the name and date already held for Carné de estudiante."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Certificación de estudios terminados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mes",
+      "name": "Ministerio de Educación Superior (MES)",
+      "description": "Ministerio de Educación Superior (MES) is the desk residents of República de Cuba use for Ingreso a la educación superior, Título universitario, and Beca MES. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "University",
+      "services": [
+        {
+          "name": "Ingreso a la educación superior",
+          "description": "Ingreso a la educación superior is a live service of Ministerio de Educación Superior (MES). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Título universitario",
+          "description": "Título universitario is a live service of Ministerio de Educación Superior (MES). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Beca MES",
+          "description": "Beca MES is a live service of Ministerio de Educación Superior (MES). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ingreso a la educación superior file was sent back because the name on the form does not match the civil register used by Ministerio de Educación Superior (MES).",
+        "The receipt for Título universitario is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Beca MES without travelling twice."
+      ],
+      "documentTips": [
+        "For Ingreso a la educación superior, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Título universitario, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ingreso a la educación superior",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Educación Superior (MES). Ask whether Ingreso a la educación superior is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ingreso a la educación superior with the name and date already held for Título universitario."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Beca MES."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minsap",
+      "name": "Ministerio de Salud Pública (MINSAP)",
+      "description": "Ministerio de Salud Pública (MINSAP) is the desk residents of República de Cuba use for Consultorio del médico de la familia, Carné de vacunación, and Ingreso hospitalario. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Stethoscope",
+      "role": "health",
+      "services": [
+        {
+          "name": "Consultorio del médico de la familia",
+          "description": "Consultorio del médico de la familia is a live service of Ministerio de Salud Pública (MINSAP). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carné de vacunación",
+          "description": "Carné de vacunación is a live service of Ministerio de Salud Pública (MINSAP). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ingreso hospitalario",
+          "description": "Ingreso hospitalario is a live service of Ministerio de Salud Pública (MINSAP). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Consultorio del médico de la familia file was sent back because the name on the form does not match the civil register used by Ministerio de Salud Pública (MINSAP).",
+        "The receipt for Carné de vacunación is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ingreso hospitalario without travelling twice."
+      ],
+      "documentTips": [
+        "For Consultorio del médico de la familia, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carné de vacunación, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consultorio del médico de la familia",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Salud Pública (MINSAP). Ask whether Consultorio del médico de la familia is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Consultorio del médico de la familia with the name and date already held for Carné de vacunación."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ingreso hospitalario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mincin",
+      "name": "Ministerio del Comercio Interior (MINCIN)",
+      "description": "Ministerio del Comercio Interior (MINCIN) is the desk residents of República de Cuba use for Libreta de abastecimiento, Bodega de productos normados, and Registro de núcleo familiar. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Receipt",
+      "services": [
+        {
+          "name": "Libreta de abastecimiento",
+          "description": "Libreta de abastecimiento is a live service of Ministerio del Comercio Interior (MINCIN). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bodega de productos normados",
+          "description": "Bodega de productos normados is a live service of Ministerio del Comercio Interior (MINCIN). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro de núcleo familiar",
+          "description": "Registro de núcleo familiar is a live service of Ministerio del Comercio Interior (MINCIN). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Libreta de abastecimiento file was sent back because the name on the form does not match the civil register used by Ministerio del Comercio Interior (MINCIN).",
+        "The receipt for Bodega de productos normados is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Registro de núcleo familiar without travelling twice."
+      ],
+      "documentTips": [
+        "For Libreta de abastecimiento, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Bodega de productos normados, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Libreta de abastecimiento",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio del Comercio Interior (MINCIN). Ask whether Libreta de abastecimiento is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Libreta de abastecimiento with the name and date already held for Bodega de productos normados."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Registro de núcleo familiar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mindus",
+      "name": "Ministerio de Industrias (MINDUS)",
+      "description": "Ministerio de Industrias (MINDUS) is the desk residents of República de Cuba use for Encargo estatal industrial, Norma técnica, and Pieza de repuesto priorizada. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Encargo estatal industrial",
+          "description": "Encargo estatal industrial is a live service of Ministerio de Industrias (MINDUS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Norma técnica",
+          "description": "Norma técnica is a live service of Ministerio de Industrias (MINDUS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pieza de repuesto priorizada",
+          "description": "Pieza de repuesto priorizada is a live service of Ministerio de Industrias (MINDUS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Encargo estatal industrial file was sent back because the name on the form does not match the civil register used by Ministerio de Industrias (MINDUS).",
+        "The receipt for Norma técnica is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pieza de repuesto priorizada without travelling twice."
+      ],
+      "documentTips": [
+        "For Encargo estatal industrial, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Norma técnica, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Encargo estatal industrial",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Industrias (MINDUS). Ask whether Encargo estatal industrial is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Encargo estatal industrial with the name and date already held for Norma técnica."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pieza de repuesto priorizada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minal",
+      "name": "Ministerio de la Industria Alimentaria (MINAL)",
+      "description": "Ministerio de la Industria Alimentaria (MINAL) is the desk residents of República de Cuba use for Plan de producción alimentaria, Distribución de la canasta, and Licencia de elaboración de alimentos. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Plan de producción alimentaria",
+          "description": "Plan de producción alimentaria is a live service of Ministerio de la Industria Alimentaria (MINAL). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Distribución de la canasta",
+          "description": "Distribución de la canasta is a live service of Ministerio de la Industria Alimentaria (MINAL). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licencia de elaboración de alimentos",
+          "description": "Licencia de elaboración de alimentos is a live service of Ministerio de la Industria Alimentaria (MINAL). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Plan de producción alimentaria file was sent back because the name on the form does not match the civil register used by Ministerio de la Industria Alimentaria (MINAL).",
+        "The receipt for Distribución de la canasta is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Licencia de elaboración de alimentos without travelling twice."
+      ],
+      "documentTips": [
+        "For Plan de producción alimentaria, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Distribución de la canasta, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Plan de producción alimentaria",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de la Industria Alimentaria (MINAL). Ask whether Plan de producción alimentaria is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Plan de producción alimentaria with the name and date already held for Distribución de la canasta."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Licencia de elaboración de alimentos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minag",
+      "name": "Ministerio de la Agricultura (MINAG)",
+      "description": "Ministerio de la Agricultura (MINAG) is the desk residents of República de Cuba use for Entrega de usufructo, Carné de productor, and Plan de acopio. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Entrega de usufructo",
+          "description": "Entrega de usufructo is a live service of Ministerio de la Agricultura (MINAG). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carné de productor",
+          "description": "Carné de productor is a live service of Ministerio de la Agricultura (MINAG). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Plan de acopio",
+          "description": "Plan de acopio is a live service of Ministerio de la Agricultura (MINAG). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Entrega de usufructo file was sent back because the name on the form does not match the civil register used by Ministerio de la Agricultura (MINAG).",
+        "The receipt for Carné de productor is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Plan de acopio without travelling twice."
+      ],
+      "documentTips": [
+        "For Entrega de usufructo, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carné de productor, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Entrega de usufructo",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de la Agricultura (MINAG). Ask whether Entrega de usufructo is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Entrega de usufructo with the name and date already held for Carné de productor."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Plan de acopio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minem",
+      "name": "Ministerio de Energía y Minas (MINEM)",
+      "description": "Ministerio de Energía y Minas (MINEM) is the desk residents of República de Cuba use for Servicio eléctrico de la UNE, Plan de combustible, and Concesión minera. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "Servicio eléctrico de la UNE",
+          "description": "Servicio eléctrico de la UNE is a live service of Ministerio de Energía y Minas (MINEM). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Plan de combustible",
+          "description": "Plan de combustible is a live service of Ministerio de Energía y Minas (MINEM). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Concesión minera",
+          "description": "Concesión minera is a live service of Ministerio de Energía y Minas (MINEM). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Servicio eléctrico de la UNE file was sent back because the name on the form does not match the civil register used by Ministerio de Energía y Minas (MINEM).",
+        "The receipt for Plan de combustible is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Concesión minera without travelling twice."
+      ],
+      "documentTips": [
+        "For Servicio eléctrico de la UNE, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Plan de combustible, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Servicio eléctrico de la UNE",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Energía y Minas (MINEM). Ask whether Servicio eléctrico de la UNE is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Servicio eléctrico de la UNE with the name and date already held for Plan de combustible."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Concesión minera."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mincex",
+      "name": "Ministerio del Comercio Exterior y la Inversión Extranjera (MINCEX)",
+      "description": "Ministerio del Comercio Exterior y la Inversión Extranjera (MINCEX) is the desk residents of República de Cuba use for Licencia de comercio exterior, Carta de intención de inversión, and Contrato de exportación. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Ship",
+      "services": [
+        {
+          "name": "Licencia de comercio exterior",
+          "description": "Licencia de comercio exterior is a live service of Ministerio del Comercio Exterior y la Inversión Extranjera (MINCEX). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Carta de intención de inversión",
+          "description": "Carta de intención de inversión is a live service of Ministerio del Comercio Exterior y la Inversión Extranjera (MINCEX). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Contrato de exportación",
+          "description": "Contrato de exportación is a live service of Ministerio del Comercio Exterior y la Inversión Extranjera (MINCEX). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia de comercio exterior file was sent back because the name on the form does not match the civil register used by Ministerio del Comercio Exterior y la Inversión Extranjera (MINCEX).",
+        "The receipt for Carta de intención de inversión is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Contrato de exportación without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia de comercio exterior, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Carta de intención de inversión, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de comercio exterior",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio del Comercio Exterior y la Inversión Extranjera (MINCEX). Ask whether Licencia de comercio exterior is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia de comercio exterior with the name and date already held for Carta de intención de inversión."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Contrato de exportación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mfp",
+      "name": "Ministerio de Finanzas y Precios (MFP)",
+      "description": "Ministerio de Finanzas y Precios (MFP) is the desk residents of República de Cuba use for Resolución de precios, Presupuesto del Estado, and Pago de tributo. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Resolución de precios",
+          "description": "Resolución de precios is a live service of Ministerio de Finanzas y Precios (MFP). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Presupuesto del Estado",
+          "description": "Presupuesto del Estado is a live service of Ministerio de Finanzas y Precios (MFP). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pago de tributo",
+          "description": "Pago de tributo is a live service of Ministerio de Finanzas y Precios (MFP). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Resolución de precios file was sent back because the name on the form does not match the civil register used by Ministerio de Finanzas y Precios (MFP).",
+        "The receipt for Presupuesto del Estado is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pago de tributo without travelling twice."
+      ],
+      "documentTips": [
+        "For Resolución de precios, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Presupuesto del Estado, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Resolución de precios",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Finanzas y Precios (MFP). Ask whether Resolución de precios is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Resolución de precios with the name and date already held for Presupuesto del Estado."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pago de tributo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mep",
+      "name": "Ministerio de Economía y Planificación (MEP)",
+      "description": "Ministerio de Economía y Planificación (MEP) is the desk residents of República de Cuba use for Plan de la economía, Asignación de divisas del plan, and Indicador de cumplimiento. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Plan de la economía",
+          "description": "Plan de la economía is a live service of Ministerio de Economía y Planificación (MEP). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Asignación de divisas del plan",
+          "description": "Asignación de divisas del plan is a live service of Ministerio de Economía y Planificación (MEP). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Indicador de cumplimiento",
+          "description": "Indicador de cumplimiento is a live service of Ministerio de Economía y Planificación (MEP). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Plan de la economía file was sent back because the name on the form does not match the civil register used by Ministerio de Economía y Planificación (MEP).",
+        "The receipt for Asignación de divisas del plan is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Indicador de cumplimiento without travelling twice."
+      ],
+      "documentTips": [
+        "For Plan de la economía, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Asignación de divisas del plan, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Plan de la economía",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Economía y Planificación (MEP). Ask whether Plan de la economía is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Plan de la economía with the name and date already held for Asignación de divisas del plan."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Indicador de cumplimiento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minjus",
+      "name": "Ministerio de Justicia (MINJUS)",
+      "description": "Ministerio de Justicia (MINJUS) is the desk residents of República de Cuba use for Certificación del Registro Civil, Protocolización notarial, and Antecedentes penales. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Certificación del Registro Civil",
+          "description": "Certificación del Registro Civil is a live service of Ministerio de Justicia (MINJUS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Protocolización notarial",
+          "description": "Protocolización notarial is a live service of Ministerio de Justicia (MINJUS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Antecedentes penales",
+          "description": "Antecedentes penales is a live service of Ministerio de Justicia (MINJUS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Certificación del Registro Civil file was sent back because the name on the form does not match the civil register used by Ministerio de Justicia (MINJUS).",
+        "The receipt for Protocolización notarial is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Antecedentes penales without travelling twice."
+      ],
+      "documentTips": [
+        "For Certificación del Registro Civil, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Protocolización notarial, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificación del Registro Civil",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Justicia (MINJUS). Ask whether Certificación del Registro Civil is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Certificación del Registro Civil with the name and date already held for Protocolización notarial."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Antecedentes penales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minint",
+      "name": "Ministerio del Interior (MININT)",
+      "description": "Ministerio del Interior (MININT) is the desk residents of República de Cuba use for Carné de identidad, Registro de dirección, and Trámite migratorio. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Carné de identidad",
+          "description": "Carné de identidad is a live service of Ministerio del Interior (MININT). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro de dirección",
+          "description": "Registro de dirección is a live service of Ministerio del Interior (MININT). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Trámite migratorio",
+          "description": "Trámite migratorio is a live service of Ministerio del Interior (MININT). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carné de identidad file was sent back because the name on the form does not match the civil register used by Ministerio del Interior (MININT).",
+        "The receipt for Registro de dirección is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Trámite migratorio without travelling twice."
+      ],
+      "documentTips": [
+        "For Carné de identidad, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Registro de dirección, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carné de identidad",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio del Interior (MININT). Ask whether Carné de identidad is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carné de identidad with the name and date already held for Registro de dirección."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Trámite migratorio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minfar",
+      "name": "Ministerio de las Fuerzas Armadas Revolucionarias (MINFAR)",
+      "description": "Ministerio de las Fuerzas Armadas Revolucionarias (MINFAR) is the desk residents of República de Cuba use for Registro militar, Servicio militar activo, and Reserva. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Registro militar",
+          "description": "Registro militar is a live service of Ministerio de las Fuerzas Armadas Revolucionarias (MINFAR). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Servicio militar activo",
+          "description": "Servicio militar activo is a live service of Ministerio de las Fuerzas Armadas Revolucionarias (MINFAR). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reserva",
+          "description": "Reserva is a live service of Ministerio de las Fuerzas Armadas Revolucionarias (MINFAR). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Registro militar file was sent back because the name on the form does not match the civil register used by Ministerio de las Fuerzas Armadas Revolucionarias (MINFAR).",
+        "The receipt for Servicio militar activo is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Reserva without travelling twice."
+      ],
+      "documentTips": [
+        "For Registro militar, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Servicio militar activo, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro militar",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de las Fuerzas Armadas Revolucionarias (MINFAR). Ask whether Registro militar is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Registro militar with the name and date already held for Servicio militar activo."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Reserva."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mitrans",
+      "name": "Ministerio del Transporte (MITRANS)",
+      "description": "Ministerio del Transporte (MITRANS) is the desk residents of República de Cuba use for Licencia de conducción, Circulación de vehículo, and Pasaje de ómnibus nacional. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Bus",
+      "services": [
+        {
+          "name": "Licencia de conducción",
+          "description": "Licencia de conducción is a live service of Ministerio del Transporte (MITRANS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Circulación de vehículo",
+          "description": "Circulación de vehículo is a live service of Ministerio del Transporte (MITRANS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Pasaje de ómnibus nacional",
+          "description": "Pasaje de ómnibus nacional is a live service of Ministerio del Transporte (MITRANS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia de conducción file was sent back because the name on the form does not match the civil register used by Ministerio del Transporte (MITRANS).",
+        "The receipt for Circulación de vehículo is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Pasaje de ómnibus nacional without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia de conducción, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Circulación de vehículo, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de conducción",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio del Transporte (MITRANS). Ask whether Licencia de conducción is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia de conducción with the name and date already held for Circulación de vehículo."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Pasaje de ómnibus nacional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mincom",
+      "name": "Ministerio de Comunicaciones (MINCOM)",
+      "description": "Ministerio de Comunicaciones (MINCOM) is the desk residents of República de Cuba use for Línea de ETECSA, Licencia de radiocomunicación, and Código postal. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "Línea de ETECSA",
+          "description": "Línea de ETECSA is a live service of Ministerio de Comunicaciones (MINCOM). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Licencia de radiocomunicación",
+          "description": "Licencia de radiocomunicación is a live service of Ministerio de Comunicaciones (MINCOM). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Código postal",
+          "description": "Código postal is a live service of Ministerio de Comunicaciones (MINCOM). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Línea de ETECSA file was sent back because the name on the form does not match the civil register used by Ministerio de Comunicaciones (MINCOM).",
+        "The receipt for Licencia de radiocomunicación is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Código postal without travelling twice."
+      ],
+      "documentTips": [
+        "For Línea de ETECSA, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Licencia de radiocomunicación, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Línea de ETECSA",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Comunicaciones (MINCOM). Ask whether Línea de ETECSA is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Línea de ETECSA with the name and date already held for Licencia de radiocomunicación."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Código postal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mincult",
+      "name": "Ministerio de Cultura (MINCULT)",
+      "description": "Ministerio de Cultura (MINCULT) is the desk residents of República de Cuba use for Carné de creador, Programación de casa de cultura, and Registro de obra. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Carné de creador",
+          "description": "Carné de creador is a live service of Ministerio de Cultura (MINCULT). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Programación de casa de cultura",
+          "description": "Programación de casa de cultura is a live service of Ministerio de Cultura (MINCULT). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro de obra",
+          "description": "Registro de obra is a live service of Ministerio de Cultura (MINCULT). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Carné de creador file was sent back because the name on the form does not match the civil register used by Ministerio de Cultura (MINCULT).",
+        "The receipt for Programación de casa de cultura is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Registro de obra without travelling twice."
+      ],
+      "documentTips": [
+        "For Carné de creador, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Programación de casa de cultura, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carné de creador",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Cultura (MINCULT). Ask whether Carné de creador is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Carné de creador with the name and date already held for Programación de casa de cultura."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Registro de obra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mintur",
+      "name": "Ministerio de Turismo (MINTUR)",
+      "description": "Ministerio de Turismo (MINTUR) is the desk residents of República de Cuba use for Licencia de casa de renta, Categoría hotelera, and Guía de turismo. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Licencia de casa de renta",
+          "description": "Licencia de casa de renta is a live service of Ministerio de Turismo (MINTUR). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Categoría hotelera",
+          "description": "Categoría hotelera is a live service of Ministerio de Turismo (MINTUR). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Guía de turismo",
+          "description": "Guía de turismo is a live service of Ministerio de Turismo (MINTUR). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia de casa de renta file was sent back because the name on the form does not match the civil register used by Ministerio de Turismo (MINTUR).",
+        "The receipt for Categoría hotelera is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Guía de turismo without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia de casa de renta, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Categoría hotelera, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de casa de renta",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Turismo (MINTUR). Ask whether Licencia de casa de renta is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia de casa de renta with the name and date already held for Categoría hotelera."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Guía de turismo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "citma",
+      "name": "Ministerio de Ciencia, Tecnología y Medio Ambiente (CITMA)",
+      "description": "Ministerio de Ciencia, Tecnología y Medio Ambiente (CITMA) is the desk residents of República de Cuba use for Licencia ambiental, Registro de investigación, and Evaluación de impacto. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Licencia ambiental",
+          "description": "Licencia ambiental is a live service of Ministerio de Ciencia, Tecnología y Medio Ambiente (CITMA). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro de investigación",
+          "description": "Registro de investigación is a live service of Ministerio de Ciencia, Tecnología y Medio Ambiente (CITMA). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Evaluación de impacto",
+          "description": "Evaluación de impacto is a live service of Ministerio de Ciencia, Tecnología y Medio Ambiente (CITMA). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia ambiental file was sent back because the name on the form does not match the civil register used by Ministerio de Ciencia, Tecnología y Medio Ambiente (CITMA).",
+        "The receipt for Registro de investigación is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Evaluación de impacto without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia ambiental, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Registro de investigación, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia ambiental",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Ciencia, Tecnología y Medio Ambiente (CITMA). Ask whether Licencia ambiental is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia ambiental with the name and date already held for Registro de investigación."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Evaluación de impacto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "micons",
+      "name": "Ministerio de la Construcción (MICONS)",
+      "description": "Ministerio de la Construcción (MICONS) is the desk residents of República de Cuba use for Licencia de construcción, Plan de viviendas, and Material de construcción asignado. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Licencia de construcción",
+          "description": "Licencia de construcción is a live service of Ministerio de la Construcción (MICONS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Plan de viviendas",
+          "description": "Plan de viviendas is a live service of Ministerio de la Construcción (MICONS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Material de construcción asignado",
+          "description": "Material de construcción asignado is a live service of Ministerio de la Construcción (MICONS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Licencia de construcción file was sent back because the name on the form does not match the civil register used by Ministerio de la Construcción (MICONS).",
+        "The receipt for Plan de viviendas is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Material de construcción asignado without travelling twice."
+      ],
+      "documentTips": [
+        "For Licencia de construcción, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Plan de viviendas, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de construcción",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de la Construcción (MICONS). Ask whether Licencia de construcción is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Licencia de construcción with the name and date already held for Plan de viviendas."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Material de construcción asignado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minrex",
+      "name": "Ministerio de Relaciones Exteriores (MINREX)",
+      "description": "Ministerio de Relaciones Exteriores (MINREX) is the desk residents of República de Cuba use for Pasaporte, Legalización consular, and Registro de cubano en el exterior. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Pasaporte",
+          "description": "Pasaporte is a live service of Ministerio de Relaciones Exteriores (MINREX). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Legalización consular",
+          "description": "Legalización consular is a live service of Ministerio de Relaciones Exteriores (MINREX). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Registro de cubano en el exterior",
+          "description": "Registro de cubano en el exterior is a live service of Ministerio de Relaciones Exteriores (MINREX). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Pasaporte file was sent back because the name on the form does not match the civil register used by Ministerio de Relaciones Exteriores (MINREX).",
+        "The receipt for Legalización consular is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Registro de cubano en el exterior without travelling twice."
+      ],
+      "documentTips": [
+        "For Pasaporte, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Legalización consular, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pasaporte",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Relaciones Exteriores (MINREX). Ask whether Pasaporte is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Pasaporte with the name and date already held for Legalización consular."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Registro de cubano en el exterior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mtss",
+      "name": "Ministerio de Trabajo y Seguridad Social (MTSS)",
+      "description": "Ministerio de Trabajo y Seguridad Social (MTSS) is the desk residents of República de Cuba use for Expediente laboral, Seguridad social, and Ubicación laboral. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Expediente laboral",
+          "description": "Expediente laboral is a live service of Ministerio de Trabajo y Seguridad Social (MTSS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Seguridad social",
+          "description": "Seguridad social is a live service of Ministerio de Trabajo y Seguridad Social (MTSS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ubicación laboral",
+          "description": "Ubicación laboral is a live service of Ministerio de Trabajo y Seguridad Social (MTSS). The counter in República de Cuba records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Expediente laboral file was sent back because the name on the form does not match the civil register used by Ministerio de Trabajo y Seguridad Social (MTSS).",
+        "The receipt for Seguridad social is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ubicación laboral without travelling twice."
+      ],
+      "documentTips": [
+        "For Expediente laboral, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Seguridad social, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Expediente laboral",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministerio de Trabajo y Seguridad Social (MTSS). Ask whether Expediente laboral is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Expediente laboral with the name and date already held for Seguridad social."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ubicación laboral."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
